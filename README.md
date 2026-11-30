@@ -4,7 +4,7 @@
 
 **Desenvolvedor Front-End & Mobile**
 
-React Native · TypeScript · Next.js · APIs REST · Firebase
+React · Next.js · React Native · TypeScript · APIs REST
 
 Apps publicados na App Store e Google Play · Fortaleza/CE · Presencial, híbrido ou remoto · English (advanced)
 
@@ -19,9 +19,9 @@ Apps publicados na App Store e Google Play · Fortaleza/CE · Presencial, híbri
 
 ## O que eu faço
 
-Sou desenvolvedor front-end e mobile na **iTarget Tecnologia**, onde entrei como trainee de TI. Construo interfaces web e aplicativos em **React Native**, da implementação à publicação nas lojas, e mantenho um app white-label em produção.
+Sou desenvolvedor front-end e mobile na **iTarget Tecnologia**, onde entrei como trainee de TI. Construo interfaces web em **React** e **Next.js** e aplicativos em **React Native**, da implementação à publicação nas lojas, e mantenho um app white-label em produção.
 
-- 📱 **Mobile e web**: telas fiéis ao design em React Native, React e TypeScript, publicadas na App Store e no Google Play
+- 💻 **Web e mobile**: telas fiéis ao design em React, Next.js, React Native e TypeScript, com apps publicados na App Store e no Google Play
 - 🔌 **Integrações**: APIs REST de terceiros, incluindo APIs financeiras, e a migração da nossa API legada para a nova, com mapeamento de endpoints, tratamento de erros e contingência
 - 📊 **Produção**: Firebase e Microsoft Clarity para monitorar, entender o uso e diagnosticar problemas
 - 🤝 **Ponte com o negócio**: discovery com as áreas de negócio, transformado em especificação técnica e em produto funcionando
@@ -52,7 +52,7 @@ Sou desenvolvedor front-end e mobile na **iTarget Tecnologia**, onde entrei como
 
 ## 🇺🇸 English
 
-**Front-End & Mobile Developer.** I build web interfaces and **React Native** apps at iTarget Tecnologia, from implementation to App Store and Google Play release, and maintain a white-label app in production. I integrate apps with REST APIs, including financial APIs and our legacy-to-new API migration, and use Firebase and Microsoft Clarity to monitor production.
+**Front-End & Mobile Developer.** I build web interfaces in **React** and **Next.js** and mobile apps in **React Native** at iTarget Tecnologia, from implementation to App Store and Google Play release, and maintain a white-label app in production. I integrate apps with REST APIs, including financial APIs and our legacy-to-new API migration, and use Firebase and Microsoft Clarity to monitor production.
 
 In personal projects I go deeper: [Acessa Evento](https://github.com/ccpnexatech/acessa-evento) is an offline-first React Native app, and [fidc-onboarding-cedente](https://github.com/ccpnexatech/fidc-onboarding-cedente) (in progress) models receivables onboarding for a simulated credit fund, from business rules to API contract. Back-end work (Node.js, NestJS, PostgreSQL) lives in my personal projects; my day job is front-end and mobile.
 
