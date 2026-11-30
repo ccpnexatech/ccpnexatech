@@ -2,7 +2,7 @@
 
 # Caio César Ponte
 
-**Desenvolvedor Front-End & Mobile · produtos financeiros**
+**Desenvolvedor Front-End & Mobile**
 
 React Native · TypeScript · Next.js · APIs REST · Firebase
 
@@ -22,8 +22,7 @@ Apps publicados na App Store e Google Play · Fortaleza/CE · Presencial, híbri
 Sou desenvolvedor front-end e mobile na **iTarget Tecnologia**, onde entrei como trainee de TI. Construo interfaces web e aplicativos em **React Native**, da implementação à publicação nas lojas, e mantenho um app white-label em produção.
 
 - 📱 **Mobile e web**: telas fiéis ao design em React Native, React e TypeScript, publicadas na App Store e no Google Play
-- 💳 **Domínio financeiro**: integração com APIs financeiras no trabalho; estudo de FIDC em projeto próprio, da regra da CVM ao contrato da API
-- 🔌 **Integrações**: migração da nossa API legada para a nova, com mapeamento de endpoints, tratamento de erros e contingência
+- 🔌 **Integrações**: APIs REST de terceiros, incluindo APIs financeiras, e a migração da nossa API legada para a nova, com mapeamento de endpoints, tratamento de erros e contingência
 - 📊 **Produção**: Firebase e Microsoft Clarity para monitorar, entender o uso e diagnosticar problemas
 - 🤝 **Ponte com o negócio**: discovery com as áreas de negócio, transformado em especificação técnica e em produto funcionando
 
@@ -31,9 +30,9 @@ Sou desenvolvedor front-end e mobile na **iTarget Tecnologia**, onde entrei como
 
 | Projeto | O que é | O que demonstra |
 |---|---|---|
-| [**fidc-onboarding-cedente**](https://github.com/ccpnexatech/fidc-onboarding-cedente) 🚧 | Onboarding de remessas de recebíveis em um FIDC simulado | Regras de elegibilidade rastreáveis até a CVM 175, contrato OpenAPI, idempotência, 29 casos de homologação no CI, conciliação SQL e 7 ADRs. Em andamento |
 | [**Acessa Evento**](https://github.com/ccpnexatech/acessa-evento) | App de eventos acessível, que funciona sem internet | React Native (Expo) offline-first, ingresso com QR assinado (Ed25519) verificado sem rede, acessibilidade testada em código |
 | [**ofix**](https://github.com/ccpnexatech/ofix) | SaaS de ordens de serviço para assistências técnicas | Next.js e TypeScript strict no front; multi-tenant com isolamento real, CI com typecheck, lint e testes, ADRs. [Demo no ar](https://ofix-web.vercel.app) |
+| [**fidc-onboarding-cedente**](https://github.com/ccpnexatech/fidc-onboarding-cedente) 🚧 | Onboarding de remessas de recebíveis em um FIDC simulado | Regras de elegibilidade rastreáveis até a CVM 175, contrato OpenAPI, idempotência, 29 casos de homologação no CI, conciliação SQL e 7 ADRs. Em andamento |
 
 > Back-end (Node.js, NestJS, PostgreSQL) eu faço nos projetos pessoais acima. No trabalho, meu dia a dia é front-end e mobile.
 
@@ -53,11 +52,11 @@ Sou desenvolvedor front-end e mobile na **iTarget Tecnologia**, onde entrei como
 
 ## 🇺🇸 English
 
-**Front-End & Mobile Developer focused on financial products.** I build web interfaces and **React Native** apps at iTarget Tecnologia, from implementation to App Store and Google Play release, and maintain a white-label app in production. I integrate apps with REST APIs, including financial APIs and our legacy-to-new API migration, and use Firebase and Microsoft Clarity to monitor production.
+**Front-End & Mobile Developer.** I build web interfaces and **React Native** apps at iTarget Tecnologia, from implementation to App Store and Google Play release, and maintain a white-label app in production. I integrate apps with REST APIs, including financial APIs and our legacy-to-new API migration, and use Firebase and Microsoft Clarity to monitor production.
 
-On my own I study the financial domain in code: [fidc-onboarding-cedente](https://github.com/ccpnexatech/fidc-onboarding-cedente) (in progress) models receivables onboarding for a simulated Brazilian credit fund, from regulation to API contract. Back-end work (Node.js, NestJS, PostgreSQL) lives in my personal projects; my day job is front-end and mobile.
+In personal projects I go deeper: [Acessa Evento](https://github.com/ccpnexatech/acessa-evento) is an offline-first React Native app, and [fidc-onboarding-cedente](https://github.com/ccpnexatech/fidc-onboarding-cedente) (in progress) models receivables onboarding for a simulated credit fund, from business rules to API contract. Back-end work (Node.js, NestJS, PostgreSQL) lives in my personal projects; my day job is front-end and mobile.
 
-Open to Front-End, Mobile or React Native Developer roles, ideally in fintech. Remote or Fortaleza-CE.
+Open to Front-End, Mobile or React Native Developer roles. Remote or Fortaleza-CE.
 
 <div align="center">
 
